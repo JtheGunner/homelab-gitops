@@ -40,6 +40,11 @@ git push (app repo)
 
 Every deployed version is a git commit — one field owner, full audit trail, trivial rollback.
 
+> [!NOTE]
+> The author's own websites currently build their images with GitHub Actions instead of kpack,
+> and Flux still rolls out every new image. This toolkit supports both: kpack is the default, and
+> [the escape hatch](#-escape-hatch-apps-that-need-a-dockerfile) describes the GitHub Actions path.
+
 ---
 
 ## 🗂️ Repository layout
